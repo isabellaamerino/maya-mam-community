@@ -12,7 +12,7 @@ Here is an example of my website.
 
 &nbsp;
 
-Start writing your story here. Replace this paragraph with your own words. Everything you type in this file appears in the reading column below the opener, and the title, tagline and byline come from settings.toml.
+Start writing your story here. Replace this paragraph with your own words. Everything you type in this file appears in the reading column below the opener, and the title, tagline and byline come from settings.toml.&nbsp;
 
 &nbsp;
 
@@ -27,11 +27,37 @@ A code block like the one above is how you place a pull quote, photo, chart, vid
 
 &nbsp;
 
+```
+| Station | Riders |
+|---|---|
+| Lake Merritt | 4,120 |
+| Fruitvale | 3,870 |
+{.table-large .table-striped}
+```
+
+&nbsp;
+
+&nbsp;
+
+```
+embed: image
+source: my-photo.jpg
+alt: A silver train on an elevated track at dusk
+caption: The first train of the day leaves the yard.
+credit: Photo by Jane Doe
+```
+
+&nbsp;
+
+Blah blah
+
+&nbsp;
+
 **Adding Embed Codes (Example)**
 
 ```
 size: text
-alt: YouTube video from the UC Berkeley School of Journalism
+alt: YouTube video from the UC Berkekley School of Journalism
 <iframe width="560" height="315" src="https://www.youtube.com/embed/PHWlqC8DMps?si=OWXXkIyizbsf1Lpf" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
 
