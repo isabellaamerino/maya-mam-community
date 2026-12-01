@@ -31,7 +31,7 @@ A code block like the one above is how you place a pull quote, photo, chart, vid
 
 ```
 size: text
-alt: YouTube video from the UC Berkekley School of Journalism
+alt: YouTube video from the UC Berkeley School of Journalism
 <iframe width="560" height="315" src="https://www.youtube.com/embed/PHWlqC8DMps?si=OWXXkIyizbsf1Lpf" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
 
