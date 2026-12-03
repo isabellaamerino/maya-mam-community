@@ -224,36 +224,27 @@ Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, tur
 ```
 embed: hotspots
 source: maya-mam-test.jpg
-alt: A desk seen from above with a laptop, coffee, notebook and tablet
-caption: Hover over a marker (or tap it on a phone) for a quick note, then click for more. Made with the hotspots builder.
-credit: Photo by Firstname Lastname
-numbered: true
 legend: true
 
 ---
-x: 23
-y: 36
-title: Lorem ipsum coffee
-text: Consectetur adipiscing elit, sed do eiusmod tempor.
-thumbnail: scrolly/03.jpg
-video: breakaway-clip.mp4
-poster: scrolly/07.jpg
+x: 28.5
+y: 58
+title: Here is a title
 
 ---
-x: 54
-y: 53
-title: The notebook
-text: Ut enim ad minim veniam, quis nostrud exercitation.
-audio: breakaway-audio.mp3
+x: 71.7
+y: 20.8
 
 ---
-x: 80
-y: 62
-title: The tablet
-text: Duis aute irure dolor in reprehenderit.
+x: 67
+y: 68
 
-Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. This pop-up holds plain text, which can include *Markdown* and [links](https://example.com).
+---
+x: 68.8
+y: 43.3
+title: Watch this video
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/GSrfpltiuts?si=KKUf9WbL3uuH5EeU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
 
 &nbsp;
