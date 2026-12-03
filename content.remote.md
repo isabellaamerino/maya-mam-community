@@ -100,7 +100,7 @@ embed: scrolly
 position: right
 
 ---
-background: scrolly/01.jpg
+background: maya-mam-test.jpg
 alt: A train on an elevated track at dusk
 
 **Lorem ipsum dolor sit amet.** Consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Scroll on to change the picture.
@@ -154,11 +154,29 @@ title: Jane Doe on the morning of the breakaway
 caption: Recorded at Lake Merritt station.
 credit: Audio by Jane Doe
 
+```
+
+&nbsp;
+
+```
 embed: audio
 source: interview.mp3
 title: Jane Doe on the morning of the breakaway
 caption: Recorded at Lake Merritt station.
 credit: Audio by Jane Doe
+
+
+```
+
+&nbsp;
+
+```
+embed: audio
+source: interview.mp3
+title: Jane Doe on the morning of the breakaway
+caption: Recorded at Lake Merritt station.
+credit: Audio by Jane Doe
+
 
 ```
 
@@ -201,7 +219,7 @@ Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, tur
 
 Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris. Integer in mauris eu nibh euismod gravida.
 
-&nbsp;
+**Hotspot Template**
 
 ```
 embed: hotspots
