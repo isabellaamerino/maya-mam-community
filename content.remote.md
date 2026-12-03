@@ -18,6 +18,23 @@ Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, tur
 
 &nbsp;
 
+Before/After Template
+
+```
+embed: juxtapose
+left: juxtapose-before.jpg
+right: juxtapose-after.jpg
+left_label: Before
+right_label: After
+start: 40
+caption: Drag the handle to compare. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+credit: Photos by Firstname Lastname
+```
+
+&nbsp;
+
+&nbsp;
+
 ```
 embed: pullquote
 cite: Someone you interviewed
@@ -95,8 +112,55 @@ credit: Photo by Jane Doe
 ```
 size: text
 alt: YouTube video from the UC Berkekley School of Journalism
-<iframe width="560" height="315" src="https://www.youtube.com/embed/PHWlqC8DMps?si=OWXXkIyizbsf1Lpf" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://youtu.be/GSrfpltiuts?si=zo1v-THMomNz7Spu" allowfullscreen></iframe>
 ```
+
+&nbsp;
+
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris. Integer in mauris eu nibh euismod gravida. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris. Integer in mauris eu nibh euismod gravida.
+
+&nbsp;
+
+```
+embed: hotspots
+source: scrolly/05.jpg
+alt: A desk seen from above with a laptop, coffee, notebook and tablet
+caption: Hover over a marker (or tap it on a phone) for a quick note, then click for more. Made with the hotspots builder.
+credit: Photo by Firstname Lastname
+numbered: true
+legend: true
+
+---
+x: 23
+y: 36
+title: Lorem ipsum coffee
+text: Consectetur adipiscing elit, sed do eiusmod tempor.
+thumbnail: scrolly/03.jpg
+video: breakaway-clip.mp4
+poster: scrolly/07.jpg
+
+---
+x: 54
+y: 53
+title: The notebook
+text: Ut enim ad minim veniam, quis nostrud exercitation.
+audio: breakaway-audio.mp3
+
+---
+x: 80
+y: 62
+title: The tablet
+text: Duis aute irure dolor in reprehenderit.
+
+Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. This pop-up holds plain text, which can include *Markdown* and [links](https://example.com).
+
+```
+
+&nbsp;
 
 &nbsp;
 
