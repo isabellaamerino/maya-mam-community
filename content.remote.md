@@ -25,7 +25,7 @@ Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, tur
 ```
 embed: juxtapose
 left: maya-mam-test.jpg
-right: juxtapose-after.jpg
+right: maya-mam-test.jpg
 left_label: Before
 right_label: After
 start: 40
@@ -64,7 +64,7 @@ caption: Scrolling over this map scrolls the page; click the map to zoom and pan
 
 ```
 embed: image
-source: scrolly/06.jpg
+source: maya-mam-test.jpg
 alt: A train interior with empty seats
 caption: Firstname Lastname, lorem ipsum consultant. A floated picture, with text wrapping around it.
 credit: Photo by Firstname Lastname
@@ -106,19 +106,19 @@ alt: A train on an elevated track at dusk
 **Lorem ipsum dolor sit amet.** Consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Scroll on to change the picture.
 
 ---
-background: scrolly/02.mp4
+background: maya-mam-test.jpg
 
 Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. This step uses a short, silent video as its background.
 
 ---
-background: scrolly/03.jpg
+background: maya-mam-test.jpg
 alt: Passengers boarding a train
 position: left
 
 Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. This card sits on the left.
 
 ---
-background: scrolly/05.jpg
+background: maya-mam-test.jpg
 alt: A station seen from above
 
 Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. After this last card the picture scrolls away.
@@ -131,7 +131,7 @@ Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deseru
 
 ```
 embed: image
-source: my-photo.jpg
+source: maya-mam-test.jpg
 alt: A silver train on an elevated track at dusk
 caption: The first train of the day leaves the yard.
 credit: Photo by Jane Doe
@@ -205,7 +205,7 @@ Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, tur
 
 ```
 embed: hotspots
-source: scrolly/05.jpg
+source: maya-mam-test.jpg
 alt: A desk seen from above with a laptop, coffee, notebook and tablet
 caption: Hover over a marker (or tap it on a phone) for a quick note, then click for more. Made with the hotspots builder.
 credit: Photo by Firstname Lastname
