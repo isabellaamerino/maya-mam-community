@@ -208,7 +208,7 @@ Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, tur
 ```
 size: text
 alt: YouTube video from the UC Berkekley School of Journalism
-<iframe width="560" height="315" src="<iframe width="560" height="315" src=<iframe width="560" height="315" src="<iframe width="560" height="315" src="https://www.youtube.com/embed/GSrfpltiuts?si=nTg9S25UuP9x1waw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/GSrfpltiuts?si=KKUf9WbL3uuH5EeU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
 
 &nbsp;
