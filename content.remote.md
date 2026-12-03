@@ -105,6 +105,39 @@ credit: Photo by Jane Doe
 
 &nbsp;
 
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris. Integer in mauris eu nibh euismod gravida. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.&nbsp;
+
+&nbsp;
+
+Audio Template
+
+```
+embed: audio
+source: interview.mp3
+title: Jane Doe on the morning of the breakaway
+caption: Recorded at Lake Merritt station.
+credit: Audio by Jane Doe
+
+embed: audio
+source: interview.mp3
+title: Jane Doe on the morning of the breakaway
+caption: Recorded at Lake Merritt station.
+credit: Audio by Jane Doe
+
+```
+
+&nbsp;
+
+&nbsp;
+
+Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris. Integer in mauris eu nibh euismod gravida.
+
+&nbsp;
+
 &nbsp;
 
 **Adding Embed Codes (Video Example)**
@@ -112,7 +145,7 @@ credit: Photo by Jane Doe
 ```
 size: text
 alt: YouTube video from the UC Berkekley School of Journalism
-<iframe width="560" height="315" src="<iframe width="560" height="315" src=<iframe width="560" height="315" src="https://www.youtube.com/embed/GSrfpltiuts?si=nTg9S25UuP9x1waw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="<iframe width="560" height="315" src=<iframe width="560" height="315" src="<iframe width="560" height="315" src="https://www.youtube.com/embed/GSrfpltiuts?si=nTg9S25UuP9x1waw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
 
 &nbsp;
