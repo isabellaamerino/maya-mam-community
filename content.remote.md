@@ -18,11 +18,13 @@ Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, tur
 
 &nbsp;
 
-Before/After Template
+&nbsp;
+
+**Before/After Template**
 
 ```
 embed: juxtapose
-left: juxtapose-before.jpg
+left: maya-mam-test.jpg
 right: juxtapose-after.jpg
 left_label: Before
 right_label: After
@@ -91,6 +93,38 @@ Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed 
 
 Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur?
 
+**Scrolly Template**
+
+```
+embed: scrolly
+position: right
+
+---
+background: scrolly/01.jpg
+alt: A train on an elevated track at dusk
+
+**Lorem ipsum dolor sit amet.** Consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Scroll on to change the picture.
+
+---
+background: scrolly/02.mp4
+
+Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. This step uses a short, silent video as its background.
+
+---
+background: scrolly/03.jpg
+alt: Passengers boarding a train
+position: left
+
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. This card sits on the left.
+
+---
+background: scrolly/05.jpg
+alt: A station seen from above
+
+Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. After this last card the picture scrolls away.
+
+```
+
 &nbsp;
 
 **Adding Photos Template**
@@ -111,7 +145,7 @@ Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, tur
 
 &nbsp;
 
-Audio Template
+**Audio Template**
 
 ```
 embed: audio
@@ -126,6 +160,17 @@ title: Jane Doe on the morning of the breakaway
 caption: Recorded at Lake Merritt station.
 credit: Audio by Jane Doe
 
+```
+
+&nbsp;
+
+&nbsp;
+
+```
+embed: pullquote
+cite: Someone you interviewed
+
+A memorable sentence from your reporting, pulled out of the story so it stands on its own.
 ```
 
 &nbsp;
