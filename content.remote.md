@@ -8,11 +8,13 @@
 
 &nbsp;
 
-Here is an example of my website.
+Start inputting the writing of the story here.
 
-&nbsp;
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
-Start writing your story here. Replace this paragraph with your own words. Everything you type in this file appears in the reading column below the opener, and the title, tagline and byline come from settings.toml.&nbsp;
+Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris. Integer in mauris eu nibh euismod gravida. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris. Integer in mauris eu nibh euismod gravida.
 
 &nbsp;
 
@@ -27,17 +29,54 @@ A code block like the one above is how you place a pull quote, photo, chart, vid
 
 &nbsp;
 
+**Adding Maps Template**
+
 ```
-| Station | Riders |
-|---|---|
-| Lake Merritt | 4,120 |
-| Fruitvale | 3,870 |
-{.table-large .table-striped}
+caption: Example of a Google Map embed
+size: large
+lock_scroll: true
+caption: Scrolling over this map scrolls the page; click the map to zoom and pan it.
+<iframe src="https://www.google.com/maps/d/embed?mid=138qwdERnKXEhwrWuROuhVQ9wc9jvRYs&ehbc=2E312F" width="640" height="480"></iframe>
 ```
 
 &nbsp;
 
+**Embedding image into text template**
+
+```
+embed: image
+source: scrolly/06.jpg
+alt: A train interior with empty seats
+caption: Firstname Lastname, lorem ipsum consultant. A floated picture, with text wrapping around it.
+credit: Photo by Firstname Lastname
+float: right
+size: text
+```
+
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris. Integer in mauris eu nibh euismod gravida. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris. Integer in mauris eu nibh euismod gravida.
+
+**Data Chart Template**
+
+```
+caption: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+credit: Chart: Datawrapper
+size: large
+<iframe title="Example chart" aria-label="Interactive chart" id="datawrapper-chart-t4fiQ" src="https://datawrapper.dwcdn.net/t4fiQ/3/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="400" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();</script>
+```
+
 &nbsp;
+
+Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem.
+
+Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur?
+
+&nbsp;
+
+**Adding Photos Template**
 
 ```
 embed: image
@@ -49,11 +88,9 @@ credit: Photo by Jane Doe
 
 &nbsp;
 
-Blah blah
-
 &nbsp;
 
-**Adding Embed Codes (Example)**
+**Adding Embed Codes (Video Example)**
 
 ```
 size: text
