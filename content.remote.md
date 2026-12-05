@@ -55,7 +55,7 @@ caption: Example of a Google Map embed
 size: large
 lock_scroll: true
 caption: Scrolling over this map scrolls the page; click the map to zoom and pan it.
-<iframe src="https://www.google.com/maps/d/u/0/viewer?mid=1xVqYazIknZaRmmo5uLdkjazQz068Ut4&ll=15.08250284842684%2C-91.63874905&z=10" width="640" height="480"></iframe>
+<iframe src="https://www.google.com/maps/d/u/0/viewer?mid=1xVqYazIknZaRmmo5uLdkjazQz068Ut4&ll=15.08250284842684%2C-91.63874905&z=10"
 ```
 
 &nbsp;
