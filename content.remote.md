@@ -6,15 +6,20 @@
   This note is a hidden comment and never appears on the website.
 -->
 
-&nbsp;
-
 **The Maya Mam: Heritage, Migration and Community**
 
 The Maya Mam are one of Guatemala's Indigenous Maya peoples, with ancestral communities concentrated in the western highlands, particularly Huehuetenango. The Mam language is an important part of their cultural heritage, carrying generations of knowledge, traditions and community identity.
 
 For many families in this region, migration is driven by economic hardship, limited opportunities, and the desire for improved living conditions. Settling in another country, however, can bring new challenges, including language barriers, separation from family, cultural adjustment, and difficulty accessing services.
 
-Research published by the Migration Policy Institute in 2022 highlights inequalities affecting Huehuetenango. Approximately 73 percent of the department's population lived in poverty, while 29 percent were illiterate. The report also found that 58 percent of the department's population identified as Indigenous.
+&nbsp;
+
+```
+caption: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+credit: Chart: Datawrapper
+size: large
+<iframe title="Poverty Rates in Huehuetenango and Guatemala" aria-label="Election donut chart" id="datawrapper-chart-23IGR" src="https://datawrapper.dwcdn.net/23IGR/2/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="581" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
+```
 
 &nbsp;
 
@@ -33,13 +38,13 @@ credit: Photos by Firstname Lastname
 
 &nbsp;
 
-&nbsp;
+Research published by the Migration Policy Institute in 2022 highlights inequalities affecting Huehuetenango. The report also found that 58 percent of the department's population identified as Indigenous.
 
 ```
 embed: pullquote
 cite: Someone you interviewed
 
-A memorable sentence from your reporting, pulled out of the story so it stands on its own.
+Approximately 73 percent of the department's population lived in poverty, while 29 percent were illiterate. 
 ```
 
 &nbsp;
