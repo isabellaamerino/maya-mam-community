@@ -8,15 +8,13 @@
 
 &nbsp;
 
-Start inputting the writing of the story here.
+**The Maya Mam: Heritage, Migration and Community**
 
-Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+The Maya Mam are one of Guatemala's Indigenous Maya peoples, with ancestral communities concentrated in the western highlands, particularly Huehuetenango. The Mam language is an important part of their cultural heritage, carrying generations of knowledge, traditions and community identity.
 
-Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris. Integer in mauris eu nibh euismod gravida. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+For many families in this region, migration is driven by economic hardship, limited opportunities, and the desire for improved living conditions. Settling in another country, however, can bring new challenges, including language barriers, separation from family, cultural adjustment, and difficulty accessing services.
 
-Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris. Integer in mauris eu nibh euismod gravida.
-
-&nbsp;
+Research published by the Migration Policy Institute in 2022 highlights inequalities affecting Huehuetenango. Approximately 73 percent of the department's population lived in poverty, while 29 percent were illiterate. The report also found that 58 percent of the department's population identified as Indigenous.
 
 &nbsp;
 
@@ -44,11 +42,32 @@ cite: Someone you interviewed
 A memorable sentence from your reporting, pulled out of the story so it stands on its own.
 ```
 
-A code block like the one above is how you place a pull quote, photo, chart, video, timeline, map or pop-up in the story. Text before it and after it flows around the media, so write your paragraphs, drop in a code block wherever an embed belongs, and keep writing. The README lists every kind of embed and its options, and the demo story shows them all in action.
+&nbsp;
+
+These figures describe the wider department, not exclusively the Mam population, but help explain some of the socioeconomic conditions surrounding migration from the region.
+
+For Indigenous immigrant women, accessing support that recognizes their language and cultural experiences is particularly important.
+
+Mujeres Unidas y Activas, an Oakland-based organization founded in 1990, empowers immigrant women through education, organizing, advocacy, and leadership development.
 
 &nbsp;
 
-**Adding Maps Template**
+```
+caption: Example of a Google Map embed
+size: large
+lock_scroll: true
+caption: Scrolling over this map scrolls the page; click the map to zoom and pan it.
+<iframe 
+src="https://www.google.com/maps/d/u/0/embed?mid=1xVqYazIknZaRmmo5uLdkjazQz068Ut4&ehbc=2E312F" width="640" height="480"></iframe>
+```
+
+&nbsp;
+
+Through Grupo Mam, the organization creates opportunities for women to maintain cultural connections, access support and develop leadership within their community.
+
+The initiative recognizes a fundamental truth: Indigenous immigrant women are not defined by the challenges they face. They are also holders of knowledge, culture, experience and the capacity to lead change.
+
+&nbsp;
 
 ```
 caption: Example of a Google Map embed
@@ -84,7 +103,7 @@ Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, tur
 caption: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 credit: Chart: Datawrapper
 size: large
-<iframe title="Example chart" aria-label="Interactive chart" id="datawrapper-chart-t4fiQ" src="https://datawrapper.dwcdn.net/t4fiQ/3/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="400" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();</script>
+<iframe title="Average Years of Schooling Among People Over 15" aria-label="Pie Chart" id="datawrapper-chart-xNgUo" src="https://datawrapper.dwcdn.net/xNgUo/3/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="511" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
 ```
 
 &nbsp;
