@@ -40,7 +40,7 @@ footer = ""
 # solid block of screen_color.
 background = ""
 # background = "hero.jpg"
-# background = "hero-loop.mp4"
+background = "maya-mam-header.mp4"
 # Still image shown while a background video loads (strongly recommended for video).
 poster = ""
 # Which part of the image stays visible when the screen is narrow:
