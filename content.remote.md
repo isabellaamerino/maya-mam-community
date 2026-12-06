@@ -15,7 +15,6 @@ For many families in this region, migration is driven by economic hardship, limi
 &nbsp;
 
 ```
-caption: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 credit: Chart: Datawrapper
 size: large
 <iframe title="Poverty Rates in Huehuetenango and Guatemala" aria-label="Election donut chart" id="datawrapper-chart-23IGR" src="https://datawrapper.dwcdn.net/23IGR/2/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="581" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
@@ -42,7 +41,6 @@ Research published by the Migration Policy Institute in 2022 highlights inequali
 
 ```
 embed: pullquote
-cite: Someone you interviewed
 
 Approximately 73 percent of the department's population lived in poverty, while 29 percent were illiterate. 
 ```
@@ -96,16 +94,21 @@ float: right
 size: text
 ```
 
-Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+**In Oakland, Maya Mam Women Are Building Community, Preserving Culture and Strengthening Their Voices**
 
-Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris. Integer in mauris eu nibh euismod gravida. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+What began as a virtual gathering of 14 Indigenous Guatemalan women in 2021 has grown into a community that now reaches more than 170 women through Mujeres Unidas y Activas.
 
-Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris. Integer in mauris eu nibh euismod gravida.
+For Maya Mam women navigating life in Oakland, migration can mean more than adjusting to a new country. It can also mean confronting language barriers, cultural isolation and the challenge of accessing services in institutions that may not understand their experiences.
+
+In response to these challenges, Mujeres Unidas y Activas (MUA), an Oakland-based organization supporting immigrant women, established Grupo Mam, also known as *Qe xjal Mam*, to create a space where Indigenous Guatemalan women could connect, access resources and strengthen their leadership.
+
+The group held its first dedicated virtual meeting in January 2021, bringing together 14 women. Since then, it has grown into a network reaching more than 170 Mam women.
+
+&nbsp;
 
 **Data Chart Template**
 
 ```
-caption: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 credit: Chart: Datawrapper
 size: large
 <iframe title="Average Years of Schooling Among People Over 15" aria-label="Pie Chart" id="datawrapper-chart-xNgUo" src="https://datawrapper.dwcdn.net/xNgUo/3/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="511" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
@@ -113,9 +116,15 @@ size: large
 
 &nbsp;
 
-Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem.
+The Maya Mam are an Indigenous Maya people whose ancestral communities are concentrated in Guatemala's western highlands, particularly the department of Huehuetenango. Their language and cultural traditions remain central to their identity, making culturally and linguistically accessible support particularly important for women rebuilding their lives in the United States.
 
-Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur?
+Grupo Mam organizes meetings twice a month, alternating between virtual gatherings and in-person sessions in Oakland. Its activities include educational workshops, emotional support, migration-grief sessions and personal development.
+
+Participants can also access individual counseling, referrals to community resources and accompaniment to appointments at hospitals and courts.
+
+Beyond providing services, the initiative has invested in developing community leadership. Eleven Mam women leaders now help facilitate activities, organize workshops and strengthen the group's outreach.
+
+&nbsp;
 
 **Scrolly Template**
 
@@ -163,11 +172,9 @@ credit: Photo by Jane Doe
 
 &nbsp;
 
-Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Grupo Mam's growth reflects an effort to ensure Indigenous immigrant women are not only represented in conversations about the services they need but also actively involved in shaping and leading those services.
 
-Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris. Integer in mauris eu nibh euismod gravida. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.&nbsp;
-
-&nbsp;
+For the women involved, the group provides an opportunity to maintain cultural connections, build relationships and develop a stronger voice in the communities where they now live.
 
 **Audio Template**
 
@@ -232,7 +239,7 @@ Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, tur
 ```
 size: text
 alt: YouTube video from the UC Berkekley School of Journalism
-<iframe width="560" height="315" src="https://www.youtube.com/embed/GSrfpltiuts?si=KKUf9WbL3uuH5EeU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/uhih2zgN2wc?si=tGMfW0NrlOkOo8Re" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
 
 &nbsp;
