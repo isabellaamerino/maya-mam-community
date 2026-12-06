@@ -168,24 +168,34 @@ caption: A slideshow: arrows, dots, swipe on phones, and a caption that changes 
 credit: Photos by Isabella Merino and Nadine Mbah
 
 ---
-image: scrolly/01.jpg
+image: maya-store-closeup.jpg
 alt: A train on an elevated track at dusk
 caption: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 
 ---
-image: scrolly/03.jpg
+image: maya-store-belts.jpg
 alt: A typewriter on a wooden desk
 caption: Sed do eiusmod tempor incididunt ut labore.
 
 ---
-image: hero.jpg
+image: maya-store-clothes.jpg
 alt: Northern lights over a rocky coast
 caption: Ut enim ad minim veniam, quis nostrud exercitation.
-credit: Photo by Someone Else
 
 ---
-image: scrolly/07.jpg
+image: maya-store-hats.jpg
 alt: A train crossing a bridge
+caption: Ut enim ad minim veniam, quis nostrud exercitation.
+
+---
+image: maya-store-string.jpg
+alt: A train crossing a bridge
+caption: Ut enim ad minim veniam, quis nostrud exercitation.
+
+---
+image: maya-store-oswaldo.jpg
+alt: A train crossing a bridge
+caption: Ut enim ad minim veniam, quis nostrud exercitation.
 
 ```
 
