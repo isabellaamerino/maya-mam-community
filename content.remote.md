@@ -260,16 +260,12 @@ text: A handwoven blouse, often made in three backstrap-loomed panels, featuring
 
 &nbsp;
 
-&nbsp;
-
 ```
-
 embed: hotspots
 source: maya-store-women-clothes-web.jpg
 caption: Color symbolism of the Maya Mam Traditional Garments
 credit: By Isabella Merino
 marker_size: 16
-legend: true
 
 ---
 x: 63.1
@@ -295,8 +291,6 @@ y: 42.5
 title: Yellow & Green
 text: Honor the sun, yellow corn, fertility, and the mountain vegetation
 ```
-
-&nbsp;
 
 &nbsp;
 
