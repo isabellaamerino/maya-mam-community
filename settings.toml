@@ -38,9 +38,9 @@ footer = ""
 # The full-screen image or video behind the title. Use a .jpg/.png for an
 # image or an .mp4 for a short, silent, looping video. Leave it empty for a
 # solid block of screen_color.
-background = ""
-# background = "hero.jpg"
 background = "maya-mam-header.mp4"
+# background = "hero.jpg"
+#background = "maya-mam-header.mp4"
 # Still image shown while a background video loads (strongly recommended for video).
 poster = ""
 # Which part of the image stays visible when the screen is narrow:
