@@ -106,8 +106,6 @@ The group held its first dedicated virtual meeting in January 2021, bringing tog
 
 &nbsp;
 
-**Data Chart Template**
-
 ```
 credit: Chart: Datawrapper
 size: large
@@ -163,11 +161,32 @@ Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deseru
 **Adding Photos Template**
 
 ```
-embed: image
-source: maya-mam-test.jpg
-alt: A silver train on an elevated track at dusk
-caption: The first train of the day leaves the yard.
-credit: Photo by Jane Doe
+embed: slideshow
+aspect: 3x2
+counter: true
+caption: A slideshow: arrows, dots, swipe on phones, and a caption that changes with each slide.
+credit: Photos by Isabella Merino and Nadine Mbah
+
+---
+image: scrolly/01.jpg
+alt: A train on an elevated track at dusk
+caption: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+---
+image: scrolly/03.jpg
+alt: A typewriter on a wooden desk
+caption: Sed do eiusmod tempor incididunt ut labore.
+
+---
+image: hero.jpg
+alt: Northern lights over a rocky coast
+caption: Ut enim ad minim veniam, quis nostrud exercitation.
+credit: Photo by Someone Else
+
+---
+image: scrolly/07.jpg
+alt: A train crossing a bridge
+
 ```
 
 &nbsp;
