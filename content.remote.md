@@ -120,6 +120,10 @@ Participants can also access individual counseling, referrals to community resou
 
 Beyond providing services, the initiative has invested in developing community leadership. Eleven Mam women leaders now help facilitate activities, organize workshops and strengthen the group's outreach.
 
+Grupo Mam's growth reflects an effort to ensure Indigenous immigrant women are not only represented in conversations about the services they need but also actively involved in shaping and leading those services.
+
+For the women involved, the group provides an opportunity to maintain cultural connections, build relationships and develop a stronger voice in the communities where they now live.
+
 &nbsp;
 
 **Scrolly Template**
@@ -197,9 +201,50 @@ caption: Oswaldo Martin looks through the traditional Maya Mam clothing articles
 
 &nbsp;
 
-Grupo Mam's growth reflects an effort to ensure Indigenous immigrant women are not only represented in conversations about the services they need but also actively involved in shaping and leading those services.
+&nbsp;
 
-For the women involved, the group provides an opportunity to maintain cultural connections, build relationships and develop a stronger voice in the communities where they now live.
+```
+embed: hotspots
+source: maya-store-model-web.jpg
+caption: Identifying the Maya Mam Garments and Clothing
+credit: By Isabella Merino
+marker_size: 19
+marker_opacity: 0.05
+marker_border: #cfc4ee
+
+---
+x: 48.7
+y: 10
+title: Sombrero
+text: A traditional straw hat, often worn with colored ribbons
+
+---
+x: 40.9
+y: 53.3
+title: Faja
+text: A woven sash or belt wrapped around the waist to secure the corte or pantalon. While many men now use leather belts for daily convenience, elders and younger men wear the traditional woven faja during fiestas, ceremonies, and cultural events to display the complete ancestral traje
+
+---
+x: 50
+y: 51.5
+title: Sobrepantalón
+text: A dark wool overpant split up the front, worn over trousers in the cool mountain climate
+
+---
+x: 40.7
+y: 76.9
+title: Pantalón
+text: Signature red-and-white striped trousers worn as part of daily or ceremonial dress
+
+---
+x: 21.1
+y: 18.2
+title: Hupil (wuq)
+text: A handwoven blouse, often made in three backstrap-loomed panels, featuring brocade patterns and colorful or ruffled collars.
+
+```
+
+&nbsp;
 
 **Audio Template**
 
