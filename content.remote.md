@@ -6,7 +6,7 @@
   This note is a hidden comment and never appears on the website.
 -->
 
-**The Maya Mam: Heritage, Migration and Community**
+**The Maya Mam: Heritage, Migration and Community** *by Nadine Mbah*
 
 The Maya Mam are one of Guatemala's Indigenous Maya peoples, with ancestral communities concentrated in the western highlands, particularly Huehuetenango. The Mam language is an important part of their cultural heritage, carrying generations of knowledge, traditions and community identity.
 
@@ -44,8 +44,6 @@ embed: pullquote
 
 Approximately 73 percent of the department's population lived in poverty, while 29 percent were illiterate. 
 ```
-
-&nbsp;
 
 These figures describe the wider department, not exclusively the Mam population, but help explain some of the socioeconomic conditions surrounding migration from the region.
 
@@ -89,12 +87,12 @@ embed: image
 source: maya-mam-test.jpg
 alt: A train interior with empty seats
 caption: Firstname Lastname, lorem ipsum consultant. A floated picture, with text wrapping around it.
-credit: Photo by Firstname Lastname
+credit: Photo by Isabella Merino
 float: right
 size: text
 ```
 
-**In Oakland, Maya Mam Women Are Building Community, Preserving Culture and Strengthening Their Voices**
+**In Oakland, Maya Mam Women Are Building Community, Preserving Culture and Strengthening Their Voices** *by Nadine Mbah*
 
 What began as a virtual gathering of 14 Indigenous Guatemalan women in 2021 has grown into a community that now reaches more than 170 women through Mujeres Unidas y Activas.
 
@@ -157,8 +155,6 @@ Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deseru
 ```
 
 &nbsp;
-
-**Adding Photos Template**
 
 ```
 embed: slideshow
