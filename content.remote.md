@@ -165,33 +165,33 @@ credit: Photos by Isabella Merino and Nadine Mbah
 
 ---
 image: maya-store-closeup.jpg
-alt: A train on an elevated track at dusk
-caption: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+alt: A close up of a Maya Mam clothing article inside a clothes store
+caption: A garment of Maya Mam traditional clothing is showcased for potential buyers
 
 ---
 image: maya-store-belts.jpg
-alt: A typewriter on a wooden desk
-caption: Sed do eiusmod tempor incididunt ut labore.
+alt: A wall full of Maya Mam traditional fabric and clothing attire
+caption: A variety of colorful Maya Mam textiles are displayed throughout the store
 
 ---
 image: maya-store-clothes.jpg
-alt: Northern lights over a rocky coast
-caption: Ut enim ad minim veniam, quis nostrud exercitation.
+alt: A tall shelf holding various folded Maya Mam garments with mannequins standing on top of the shelf wearing the clothes
+caption: A variety of women's Maya Mam garments are organized for customers to look through
 
 ---
 image: maya-store-hats.jpg
-alt: A train crossing a bridge
-caption: Ut enim ad minim veniam, quis nostrud exercitation.
+alt: A pile of Maya Mam traditional male hats are placed on top of a shelf
+caption: Maya Mam traditional male hats are on for display
 
 ---
 image: maya-store-string.jpg
-alt: A train crossing a bridge
-caption: Ut enim ad minim veniam, quis nostrud exercitation.
+alt: A wall of colorful string and sewing tools are on display 
+caption: A variety of colorful string and sewing tools are on display for potential buyers
 
 ---
 image: maya-store-oswaldo.jpg
-alt: A train crossing a bridge
-caption: Ut enim ad minim veniam, quis nostrud exercitation.
+alt: Oswaldo Martin stands in front of a shelf full of Maya Mam traditional articles 
+caption: Oswaldo Martin looks through the traditional Maya Mam clothing articles 
 
 ```
 
@@ -254,8 +254,6 @@ A memorable sentence from your reporting, pulled out of the story so it stands o
 Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
 Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris. Integer in mauris eu nibh euismod gravida.
-
-&nbsp;
 
 &nbsp;
 
