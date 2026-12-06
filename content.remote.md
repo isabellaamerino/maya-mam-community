@@ -47,6 +47,16 @@ Approximately 73 percent of the department's population lived in poverty, while 
 
 These figures describe the wider department, not exclusively the Mam population, but help explain some of the socioeconomic conditions surrounding migration from the region.
 
+&nbsp;
+
+```
+credit: Chart: Datawrapper
+size: large
+<iframe title="Average Years of Schooling Among People Over 15" aria-label="Pie Chart" id="datawrapper-chart-xNgUo" src="https://datawrapper.dwcdn.net/xNgUo/3/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="511" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
+```
+
+&nbsp;
+
 For Indigenous immigrant women, accessing support that recognizes their language and cultural experiences is particularly important.
 
 Mujeres Unidas y Activas, an Oakland-based organization founded in 1990, empowers immigrant women through education, organizing, advocacy, and leadership development.
@@ -102,12 +112,12 @@ In response to these challenges, Mujeres Unidas y Activas (MUA), an Oakland-base
 
 The group held its first dedicated virtual meeting in January 2021, bringing together 14 women. Since then, it has grown into a network reaching more than 170 Mam women.
 
-&nbsp;
+**Insert Mujeres Unidas Activas Interview here**
 
 ```
-credit: Chart: Datawrapper
-size: large
-<iframe title="Average Years of Schooling Among People Over 15" aria-label="Pie Chart" id="datawrapper-chart-xNgUo" src="https://datawrapper.dwcdn.net/xNgUo/3/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="511" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
+size: text
+alt: YouTube video from the UC Berkekley School of Journalism
+<iframe width="560" height="315" src="https://www.youtube.com/embed/uhih2zgN2wc?si=tGMfW0NrlOkOo8Re" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
 
 &nbsp;
@@ -116,17 +126,9 @@ The Maya Mam are an Indigenous Maya people whose ancestral communities are conce
 
 Grupo Mam organizes meetings twice a month, alternating between virtual gatherings and in-person sessions in Oakland. Its activities include educational workshops, emotional support, migration-grief sessions and personal development.
 
-Participants can also access individual counseling, referrals to community resources and accompaniment to appointments at hospitals and courts.
-
-Beyond providing services, the initiative has invested in developing community leadership. Eleven Mam women leaders now help facilitate activities, organize workshops and strengthen the group's outreach.
-
-Grupo Mam's growth reflects an effort to ensure Indigenous immigrant women are not only represented in conversations about the services they need but also actively involved in shaping and leading those services.
-
-For the women involved, the group provides an opportunity to maintain cultural connections, build relationships and develop a stronger voice in the communities where they now live.
-
 &nbsp;
 
-**Scrolly Template**
+**Scrolly Template (include MUA information here with photos/screenshots)**
 
 ```
 embed: scrolly
@@ -159,6 +161,18 @@ Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deseru
 ```
 
 &nbsp;
+
+Participants can also access individual counseling, referrals to community resources and accompaniment to appointments at hospitals and courts.
+
+Beyond providing services, the initiative has invested in developing community leadership. Eleven Mam women leaders now help facilitate activities, organize workshops and strengthen the group's outreach.
+
+Grupo Mam's growth reflects an effort to ensure Indigenous immigrant women are not only represented in conversations about the services they need but also actively involved in shaping and leading those services.
+
+For the women involved, the group provides an opportunity to maintain cultural connections, build relationships and develop a stronger voice in the communities where they now live.
+
+&nbsp;
+
+**Insert Oswaldo interview information here**
 
 ```
 embed: slideshow
@@ -246,7 +260,7 @@ text: A handwoven blouse, often made in three backstrap-loomed panels, featuring
 
 &nbsp;
 
-**Audio Template**
+**Audio (add the audio of the MUA and Oswaldo saying their names/info in their native language)**
 
 ```
 embed: audio
@@ -294,8 +308,6 @@ A memorable sentence from your reporting, pulled out of the story so it stands o
 
 &nbsp;
 
-&nbsp;
-
 Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
 Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris. Integer in mauris eu nibh euismod gravida.
@@ -317,34 +329,6 @@ Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu 
 Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris. Integer in mauris eu nibh euismod gravida. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
 Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris. Integer in mauris eu nibh euismod gravida.
-
-**Hotspot Template**
-
-```
-embed: hotspots
-source: maya-mam-test.jpg
-legend: true
-
----
-x: 28.5
-y: 58
-title: Here is a title
-
----
-x: 71.7
-y: 20.8
-
----
-x: 67
-y: 68
-
----
-x: 68.8
-y: 43.3
-title: Watch this video
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/GSrfpltiuts?si=KKUf9WbL3uuH5EeU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-```
 
 &nbsp;
 
