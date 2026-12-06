@@ -171,17 +171,17 @@ caption: A garment of Maya Mam traditional clothing is showcased for potential b
 ---
 image: maya-store-belts.jpg
 alt: A wall full of Maya Mam traditional fabric and clothing attire
-caption: A variety of colorful Maya Mam textiles are displayed throughout the store
+caption: A variety of colorful Maya Mam textiles are displayed throughout the store, displaying fajas (pas) a woven sash or belt wrapped around the waist to secure the corte
 
 ---
 image: maya-store-clothes.jpg
 alt: A tall shelf holding various folded Maya Mam garments with mannequins standing on top of the shelf wearing the clothes
-caption: A variety of women's Maya Mam garments are organized for customers to look through
+caption: A variety of women's Maya Mam Huipils (wuq) are organized for customers to look through. These are handwoven blouses, often made in three backstrap-loomed panels, featuring brocade patterns and colorful or ruffled collars
 
 ---
 image: maya-store-hats.jpg
-alt: A pile of Maya Mam traditional male hats are placed on top of a shelf
-caption: Maya Mam traditional male hats are on for display
+alt: A pile of Maya Mam traditional male sombreros are placed on top of a shelf
+caption: Maya Mam traditional male straw sombreros are on for display, often worn with colored ribbons
 
 ---
 image: maya-store-string.jpg
