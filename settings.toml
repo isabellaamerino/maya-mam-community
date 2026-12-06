@@ -17,9 +17,9 @@
 # set this, it will default to the content.md file on Github. The Doc must
 # be public "Anyone with the link". To rebuild site, Actions > "Run workflow"
 content_url = "https://docs.google.com/document/d/1_8fe8skNKoVZkm07Lm0f5YgNDngE9zII/edit?usp=sharing&ouid=110729089936133930915&rtpof=true&sd=true"
-title = "Maya Mam Community"
-tagline = "A sentence or two that sets up the story and makes the reader want to scroll."
-byline = "By Your Name"
+title = "Seeking Refuge Beyond Home"
+tagline = "An exploration of the Maya Mam community's journey from Guatemala to Oakland"
+byline = "By Wuendy Calmo, Nadine Mbah, Isabella Merino, Suad Mohamed"
 date = ""
 # Short summary used by search engines and social media previews.
 description = ""
@@ -45,7 +45,7 @@ background = ""
 poster = ""
 # Which part of the image stays visible when the screen is narrow:
 # "center", "top", "bottom", "left", "right", or e.g. "30% 60%".
-background_position = "center"
+background_position = "bottom left"
 # A tinted layer between the image and the text, so the text stays readable.
 screen_color = "#000000"
 screen_opacity = 0.45
