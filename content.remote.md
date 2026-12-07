@@ -90,13 +90,11 @@ caption: Scrolling over this map scrolls the page; click the map to zoom and pan
 
 &nbsp;
 
-**Embedding image into text template**
-
 ```
 embed: image
-source: maya-mam-test.jpg
-alt: A train interior with empty seats
-caption: Firstname Lastname, lorem ipsum consultant. A floated picture, with text wrapping around it.
+source: maya-mam-group.jpg
+alt: A group of three women stand together in front of plants
+caption: Some of the members of Mujeres Unidas Activas stand together in their group's garden
 credit: Photo by Isabella Merino
 float: right
 size: text
@@ -211,7 +209,7 @@ caption: Oswaldo Martin looks through the traditional Maya Mam clothing articles
 
 &nbsp;
 
-**Strengthening Oakland’s growing Mam community** *By Isabella Merino*
+**Strengthening Oakland’s growing Mam community** *by Isabella Merino*
 
 For more than 20 years, Oswaldo Martin has watched Oakland’s Mam community grow from a small population into a significant presence throughout the city. From neighborhood stores and schools to street vendors, he said, the community’s growth has helped change how Indigenous Guatemalans are recognized.&nbsp;
 
