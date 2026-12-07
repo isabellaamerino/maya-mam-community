@@ -322,7 +322,7 @@ Today, Martin operates his own construction business and hopes to improve connec
 
 “We have to create structures for ourselves,” Martin said. “We have to create solidarity networks to be able to meet the moment.”
 
-**Audio (add the audio of the MUA and Oswaldo saying their names/info in their native language)**
+&nbsp;
 
 ```
 embed: grid
