@@ -100,7 +100,7 @@ float: right
 size: text
 ```
 
-**In Oakland, Maya Mam Women Are Building Community, Preserving Culture and Strengthening Their Voices** *by Nadine Mbah*
+**In Oakland, Maya Mam Women Are Building Community, Preserving Culture and Strengthening Their Voices** *by Nadine Mbah and Isabella Merino*
 
 What began as a virtual gathering of 14 Indigenous Guatemalan women in 2021 has grown into a community that now reaches more than 170 women through Mujeres Unidas y Activas.
 
@@ -149,9 +149,25 @@ Its activities include educational workshops, emotional support, migration-grief
 
 &nbsp;
 
+Marta Sánchez, who has worked with MUA for five years and coordinates Grupo Mam, said the organization provides resources and interpretation to help Indigenous women access services in their own language. She said the group brings together women from several communities in Huehuetenango, including Santiago Chimaltenango, Todos Santos Cuchumatán and Santa Bárbara.
+
 Participants can also access individual counseling, referrals to community resources and accompaniment to appointments at hospitals and courts.
 
-Beyond providing services, the initiative has invested in developing community leadership. Eleven Mam women leaders now help facilitate activities, organize workshops and strengthen the group's outreach.
+The organization also provides leadership training, including workshops that prepare women to support others experiencing emotional challenges and wage theft.
+
+Beyond providing services, the initiative has invested in developing community leadership. Eleven Mam women leaders now help facilitate activities, organize workshops and strengthen the group's outreach. Some members also serve as interpreters, allowing women who speak Mam and Spanish to help others access information.
+
+For Leticia, who joined MUA about three years ago, the organization became a place to develop her leadership skills and support other women. After participating in leadership and emotional wellness workshops, she began volunteering and helping facilitate group meetings.
+
+&nbsp;
+
+```
+embed: pullquote
+caption: -Leticia
+I found a community, tools to grow and the opportunity to become a stronger, more confident woman capable of supporting other women.
+```
+
+&nbsp;
 
 Grupo Mam's growth reflects an effort to ensure Indigenous immigrant women are not only represented in conversations about the services they need but also actively involved in shaping and leading those services.
 
