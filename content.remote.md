@@ -133,25 +133,25 @@ embed: scrolly
 position: right
 
 ---
-background: maya-mam-test.jpg
+background: maya-mam-woman.jpg
 alt: A train on an elevated track at dusk
 
 **Lorem ipsum dolor sit amet.** Consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Scroll on to change the picture.
 
 ---
-background: maya-mam-test.jpg
+background: maya-mam-fruit.jpg
 
 Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. This step uses a short, silent video as its background.
 
 ---
-background: maya-mam-test.jpg
+background: maya-mam-backyard.jpg
 alt: Passengers boarding a train
 position: left
 
 Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. This card sits on the left.
 
 ---
-background: maya-mam-test.jpg
+background: maya-mam-chickens.jpg
 alt: A station seen from above
 
 Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. After this last card the picture scrolls away.
