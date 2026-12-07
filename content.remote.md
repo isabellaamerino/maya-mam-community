@@ -151,9 +151,7 @@ Its activities include educational workshops, emotional support, migration-grief
 
 Marta Sánchez, who has worked with MUA for five years and coordinates Grupo Mam, said the organization provides resources and interpretation to help Indigenous women access services in their own language. She said the group brings together women from several communities in Huehuetenango, including Santiago Chimaltenango, Todos Santos Cuchumatán and Santa Bárbara.
 
-Participants can also access individual counseling, referrals to community resources and accompaniment to appointments at hospitals and courts.
-
-The organization also provides leadership training, including workshops that prepare women to support others experiencing emotional challenges and wage theft.
+Participants can also access individual counseling, referrals to community resources and accompaniment to appointments at hospitals and courts. The organization also provides leadership training, including workshops that prepare women to support others experiencing emotional challenges and wage theft.
 
 Beyond providing services, the initiative has invested in developing community leadership. Eleven Mam women leaders now help facilitate activities, organize workshops and strengthen the group's outreach. Some members also serve as interpreters, allowing women who speak Mam and Spanish to help others access information.
 
@@ -327,11 +325,39 @@ Today, Martin operates his own construction business and hopes to improve connec
 **Audio (add the audio of the MUA and Oswaldo saying their names/info in their native language)**
 
 ```
+embed: grid
+columns: 3
+aspect: 4x1
+size: large
+caption: A three-by-two grid mixing photos, a video, and photos with audio under them.
+
+---
 embed: audio
-source: interview.mp3
-title: Jane Doe on the morning of the breakaway
-caption: Recorded at Lake Merritt station.
-credit: Audio by Jane Doe
+source: lorem-ipsum.mp3
+image: maya-mam-test.jpg
+alt: Commuters on a crowded station platform
+caption: Consectetur, with sound
+
+---
+embed: audio
+source: lorem-ipsum.mp3
+image: maya-mam-test.jpg
+alt: Commuters on a crowded station platform
+caption: Consectetur, with sound
+
+---
+embed: audio
+source: lorem-ipsum.mp3
+image: maya-mam-test.jpg
+alt: Commuters on a crowded station platform
+caption: Consectetur, with sound
+
+---
+embed: audio
+source: lorem-ipsum.mp3
+image: maya-mam-test.jpg
+alt: Commuters on a crowded station platform
+caption: Consectetur, with sound
 
 ```
 
