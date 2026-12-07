@@ -22,17 +22,15 @@ size: large
 
 &nbsp;
 
-**Before/After Template**
-
 ```
 embed: juxtapose
-left: maya-mam-test.jpg
-right: maya-mam-test.jpg
-left_label: Before
-right_label: After
+left: maya-mam-before.jpg
+right: maya-mam-after.jpg
+left_label: Guatemala
+right_label: Oakland
 start: 40
-caption: Drag the handle to compare. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-credit: Photos by Firstname Lastname
+caption: The different lives of the Maya Mam from Guatemala to Oakland
+credit: Photos by Wuendy Calmo
 ```
 
 &nbsp;
