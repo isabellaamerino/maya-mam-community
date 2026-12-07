@@ -170,16 +170,6 @@ Grupo Mam's growth reflects an effort to ensure Indigenous immigrant women are n
 
 For the women involved, the group provides an opportunity to maintain cultural connections, build relationships and develop a stronger voice in the communities where they now live.
 
-**Strengthening Oakland’s growing Mam community** *By Isabella Merino*
-
-For more than 20 years, Oswaldo Martin has watched Oakland’s Mam community grow from a small population into a significant presence throughout the city. From neighborhood stores and schools to street vendors, he said, the community’s growth has helped change how Indigenous Guatemalans are recognized.&nbsp;
-
-“When I first went to grade school, there was hardly any other Mam kids,” Martin said. “And then now the population has really boomed.”
-
-As a community leader and interpreter, Martin has spent much of his career helping Mam-speaking residents navigate institutions that often lack adequate language services. His work has taken him to immigration, family and criminal courts, as well as hospitals and clinics, where he has interpreted during medical appointments and other important moments.
-
-“As an interpreter, I’m not only bridging the language gap,” Martin said. “I’m also present in the most important moments of a lot of my people’s lives.”
-
 ```
 embed: slideshow
 aspect: 3x2
@@ -221,20 +211,15 @@ caption: Oswaldo Martin looks through the traditional Maya Mam clothing articles
 
 &nbsp;
 
-Through these experiences, Martin has gained firsthand insight into the challenges facing Oakland’s Indigenous Guatemalan community. He has also helped residents understand their rights through workplace workshops and interpreting services.
+**Strengthening Oakland’s growing Mam community** *By Isabella Merino*
 
-&nbsp;
+For more than 20 years, Oswaldo Martin has watched Oakland’s Mam community grow from a small population into a significant presence throughout the city. From neighborhood stores and schools to street vendors, he said, the community’s growth has helped change how Indigenous Guatemalans are recognized.&nbsp;
 
-```
-embed: pullquote
-Language is not only for representation outside of the community, but for agency within the community
-```
+“When I first went to grade school, there was hardly any other Mam kids,” Martin said. “And then now the population has really boomed.”
 
-&nbsp;
+As a community leader and interpreter, Martin has spent much of his career helping Mam-speaking residents navigate institutions that often lack adequate language services. His work has taken him to immigration, family and criminal courts, as well as hospitals and clinics, where he has interpreted during medical appointments and other important moments.
 
-Oakland is home to speakers of four different Mam languages, bringing together people from Indigenous communities that may have had limited opportunities to communicate with one another in Guatemala because of geographical barriers. Martin sees Oakland as a unique place for these communities to build connections.&nbsp;
-
-&nbsp;
+“As an interpreter, I’m not only bridging the language gap,” Martin said. “I’m also present in the most important moments of a lot of my people’s lives.”
 
 ```
 embed: hotspots
@@ -276,6 +261,21 @@ title: Hupil (wuq)
 text: A handwoven blouse, often made in three backstrap-loomed panels, featuring brocade patterns and colorful or ruffled collars.
 
 ```
+
+&nbsp;
+
+Through these experiences, Martin has gained firsthand insight into the challenges facing Oakland’s Indigenous Guatemalan community. He has also helped residents understand their rights through workplace workshops and interpreting services.
+
+&nbsp;
+
+```
+embed: pullquote
+Language is not only for representation outside of the community, but for agency within the community
+```
+
+&nbsp;
+
+Oakland is home to speakers of four different Mam languages, bringing together people from Indigenous communities that may have had limited opportunities to communicate with one another in Guatemala because of geographical barriers. Martin sees Oakland as a unique place for these communities to build connections.&nbsp;
 
 &nbsp;
 
