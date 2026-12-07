@@ -223,7 +223,7 @@ As a community leader and interpreter, Martin has spent much of his career helpi
 embed: hotspots
 source: maya-store-model-web.jpg
 caption: Identifying the Maya Mam Garments and Clothing
-credit: By Isabella Merino
+credit: By Isabella Merino,photo by Nadine Mbah
 marker_size: 19
 marker_opacity: 0.05
 marker_border: #cfc4ee
@@ -281,7 +281,7 @@ Oakland is home to speakers of four different Mam languages, bringing together p
 embed: hotspots
 source: maya-store-women-clothes-web.jpg
 caption: Color symbolism of the Maya Mam Traditional Garments
-credit: By Isabella Merino
+credit: By Isabella Merino,photo by Nadine Mbah
 marker_size: 16
 
 ---
