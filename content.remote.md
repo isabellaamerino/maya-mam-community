@@ -334,28 +334,28 @@ caption: A three-by-two grid mixing photos, a video, and photos with audio under
 ---
 embed: audio
 source: lorem-ipsum.mp3
-image: maya-mam-test.jpg
+image: maya-mam-woman1.jpg
 alt: Commuters on a crowded station platform
 caption: Consectetur, with sound
 
 ---
 embed: audio
 source: lorem-ipsum.mp3
-image: maya-mam-test.jpg
+image: maya-mam-woman2.jpg
 alt: Commuters on a crowded station platform
 caption: Consectetur, with sound
 
 ---
 embed: audio
 source: lorem-ipsum.mp3
-image: maya-mam-test.jpg
+image: maya-mam-woman3.jpg
 alt: Commuters on a crowded station platform
 caption: Consectetur, with sound
 
 ---
 embed: audio
 source: lorem-ipsum.mp3
-image: maya-mam-test.jpg
+image: maya-mam-oswaldo2.jpg
 alt: Commuters on a crowded station platform
 caption: Consectetur, with sound
 
