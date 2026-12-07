@@ -120,41 +120,30 @@ alt: YouTube video from the UC Berkekley School of Journalism
 
 &nbsp;
 
-The Maya Mam are an Indigenous Maya people whose ancestral communities are concentrated in Guatemala's western highlands, particularly the department of Huehuetenango. Their language and cultural traditions remain central to their identity, making culturally and linguistically accessible support particularly important for women rebuilding their lives in the United States.
-
-Grupo Mam organizes meetings twice a month, alternating between virtual gatherings and in-person sessions in Oakland. Its activities include educational workshops, emotional support, migration-grief sessions and personal development.
-
-&nbsp;
-
-**Scrolly Template (include MUA information here with photos/screenshots)**
-
 ```
 embed: scrolly
 position: right
 
 ---
 background: maya-mam-woman.jpg
-alt: A train on an elevated track at dusk
 
-**Lorem ipsum dolor sit amet.** Consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Scroll on to change the picture.
+The Maya Mam are an Indigenous Maya people whose ancestral communities are concentrated in Guatemala's western highlands, particularly the department of Huehuetenango.
 
 ---
 background: maya-mam-fruit.jpg
 
-Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. This step uses a short, silent video as its background.
+Their language and cultural traditions remain central to their identity, making culturally and linguistically accessible support particularly important for women rebuilding their lives in the United States.
 
 ---
 background: maya-mam-backyard.jpg
-alt: Passengers boarding a train
 position: left
 
-Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. This card sits on the left.
+Grupo Mam organizes meetings twice a month, alternating between virtual gatherings and in-person sessions in Oakland. 
 
 ---
 background: maya-mam-chickens.jpg
-alt: A station seen from above
 
-Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. After this last card the picture scrolls away.
+Its activities include educational workshops, emotional support, migration-grief sessions and personal development.
 
 ```
 
