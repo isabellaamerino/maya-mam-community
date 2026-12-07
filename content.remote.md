@@ -327,7 +327,7 @@ Today, Martin operates his own construction business and hopes to improve connec
 ```
 embed: grid
 columns: 3
-aspect: 4x1
+aspect: 2x2
 size: large
 caption: A three-by-two grid mixing photos, a video, and photos with audio under them.
 
@@ -358,30 +358,6 @@ source: lorem-ipsum.mp3
 image: maya-mam-test.jpg
 alt: Commuters on a crowded station platform
 caption: Consectetur, with sound
-
-```
-
-&nbsp;
-
-```
-embed: audio
-source: interview.mp3
-title: Jane Doe on the morning of the breakaway
-caption: Recorded at Lake Merritt station.
-credit: Audio by Jane Doe
-
-
-```
-
-&nbsp;
-
-```
-embed: audio
-source: interview.mp3
-title: Jane Doe on the morning of the breakaway
-caption: Recorded at Lake Merritt station.
-credit: Audio by Jane Doe
-
 
 ```
 
