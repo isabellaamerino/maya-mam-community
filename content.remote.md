@@ -329,35 +329,35 @@ embed: grid
 columns: 3
 aspect: 3x2
 size: large
-caption: A three-by-two grid mixing photos, a video, and photos with audio under them.
+caption: The women from Mujeres Unidas Activas and Oswaldo Martin introduce themselves in their native Maya Mam language
 
 ---
 embed: audio
 source: maya-mam-marta.mp3
 image: maya-mam-woman1.jpg
 alt: Commuters on a crowded station platform
-caption: Consectetur, with sound
+caption: Marta
 
 ---
 embed: audio
-source: lorem-ipsum.mp3
+source: maya-mam-leticia.mp3
 image: maya-mam-woman2.jpg
 alt: Commuters on a crowded station platform
-caption: Consectetur, with sound
+caption: Leticia
 
 ---
 embed: audio
-source: lorem-ipsum.mp3
+source: maya-mam-evelyn.mp3
 image: maya-mam-woman3.jpg
 alt: Commuters on a crowded station platform
-caption: Consectetur, with sound
+caption: Evelyn
 
 ---
 embed: audio
-source: lorem-ipsum.mp3
+source: maya-mam-oswaldointro.mp3
 image: maya-mam-oswaldo2.jpg
 alt: Commuters on a crowded station platform
-caption: Consectetur, with sound
+caption: Oswaldo
 
 ```
 
