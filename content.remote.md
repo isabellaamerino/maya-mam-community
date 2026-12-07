@@ -327,7 +327,7 @@ Today, Martin operates his own construction business and hopes to improve connec
 ```
 embed: grid
 columns: 3
-aspect: 2x2
+aspect: 3x2
 size: large
 caption: A three-by-two grid mixing photos, a video, and photos with audio under them.
 
