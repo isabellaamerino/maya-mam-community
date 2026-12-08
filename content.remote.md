@@ -112,8 +112,8 @@ The group held its first dedicated virtual meeting in January 2021, bringing tog
 
 ```
 size: text
-alt: YouTube video from the UC Berkekley School of Journalism
-<iframe width="560" height="315" src="https://www.youtube.com/embed/uhih2zgN2wc?si=tGMfW0NrlOkOo8Re" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+alt: YouTube video of the Mujeres Unidas Activas introduction of themselves and their group
+<iframe width="560" height="315" src="https://www.youtube.com/embed/HVoBzRSWr5g?si=iCbcM5Tinpd9zj_b" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
 
 &nbsp;
@@ -365,14 +365,10 @@ Rather than relying solely on outside institutions to address community challeng
 
 “My hope in my community here in Oakland is to create opportunities,” he said. “And I think we will be the ones to lead in the rejuvenation of Oakland.”
 
-&nbsp;
-
-**Adding Embed Codes (Video Example)**
-
 ```
 size: text
-alt: YouTube video from the UC Berkekley School of Journalism
-<iframe width="560" height="315" src="https://www.youtube.com/embed/uhih2zgN2wc?si=tGMfW0NrlOkOo8Re" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+alt: YouTube video detailing Oswaldo Martin's personal experience as a Maya Mam
+<iframe width="560" height="315" src="https://www.youtube.com/embed/eo_WQg6ip5A?si=7E3o8UalQcCcPlPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
 
 &nbsp;
