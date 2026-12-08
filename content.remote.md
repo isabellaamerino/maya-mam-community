@@ -30,7 +30,7 @@ left_label: Guatemala
 right_label: Oakland
 start: 40
 caption: The different lives of the Maya Mam from Guatemala to Oakland
-credit: Photos by Wuendy Calmo
+credit: Photos by Mujeres Unidas Activas (MUA)
 ```
 
 &nbsp;
