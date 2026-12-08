@@ -73,7 +73,7 @@ scroll_indicator = true
 scroll_indicator_color = ""
 # Sound for a background video. The video always starts silent (browsers
 # insist); when audio = true a small button lets the reader turn the sound on.
-audio = false
+audio = true
 # Where the button sits: "top-left", "top-right" or "bottom-center" (above the arrow).
 audio_position = "bottom-center"
 audio_label = "Click for audio"
