@@ -149,17 +149,6 @@ Marta Sánchez, who has worked with MUA for five years and coordinates Grupo Mam
 
 Participants can also access individual counseling, referrals to community resources and accompaniment to appointments at hospitals and courts. The organization also provides leadership training, including workshops that prepare women to support others experiencing emotional challenges and wage theft.
 
-&nbsp;
-
-```
-size: text
-alt: YouTube 360 video of the MUA Garden
-<iframe width="560" height="315" src="https://www.youtube.com/embed/uhih2zgN2wc?si=GPArnphijYF-WEpL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-caption: 360 of the Mujeres Unidas Activas garden, by Wuendy Calmo
-```
-
-&nbsp;
-
 Beyond providing services, the initiative has invested in developing community leadership. Eleven Mam women leaders now help facilitate activities, organize workshops and strengthen the group's outreach. Some members also serve as interpreters, allowing women who speak Mam and Spanish to help others access information.
 
 For Leticia, who joined MUA about three years ago, the organization became a place to develop her leadership skills and support other women. After participating in leadership and emotional wellness workshops, she began volunteering and helping facilitate group meetings.
