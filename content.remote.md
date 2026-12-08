@@ -177,6 +177,12 @@ Grupo Mam's growth reflects an effort to ensure Indigenous immigrant women are n
 
 For the women involved, the group provides an opportunity to maintain cultural connections, build relationships and develop a stronger voice in the communities where they now live.
 
+**Strengthening Oakland’s growing Mam community** *by Isabella Merino*
+
+For more than 20 years, Oswaldo Martin has watched Oakland’s Mam community grow from a small population into a significant presence throughout the city. From neighborhood stores and schools to street vendors, he said, the community’s growth has helped change how Indigenous Guatemalans are recognized.&nbsp;
+
+“When I first went to grade school, there was hardly any other Mam kids,” Martin said. “And then now the population has really boomed.”
+
 ```
 embed: slideshow
 aspect: 3x2
@@ -217,12 +223,6 @@ caption: Oswaldo Martin looks through the traditional Maya Mam clothing articles
 ```
 
 &nbsp;
-
-**Strengthening Oakland’s growing Mam community** *by Isabella Merino*
-
-For more than 20 years, Oswaldo Martin has watched Oakland’s Mam community grow from a small population into a significant presence throughout the city. From neighborhood stores and schools to street vendors, he said, the community’s growth has helped change how Indigenous Guatemalans are recognized.&nbsp;
-
-“When I first went to grade school, there was hardly any other Mam kids,” Martin said. “And then now the population has really boomed.”
 
 As a community leader and interpreter, Martin has spent much of his career helping Mam-speaking residents navigate institutions that often lack adequate language services. His work has taken him to immigration, family and criminal courts, as well as hospitals and clinics, where he has interpreted during medical appointments and other important moments.
 
