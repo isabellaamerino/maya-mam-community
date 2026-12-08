@@ -108,8 +108,6 @@ In response to these challenges, Mujeres Unidas y Activas (MUA), an Oakland-base
 
 The group held its first dedicated virtual meeting in January 2021, bringing together 14 women. Since then, it has grown into a network reaching more than 170 Mam women.
 
-**Insert Mujeres Unidas Activas Interview here**
-
 ```
 size: text
 alt: YouTube video of the Mujeres Unidas Activas introduction of themselves and their group
@@ -150,6 +148,16 @@ Its activities include educational workshops, emotional support, migration-grief
 Marta Sánchez, who has worked with MUA for five years and coordinates Grupo Mam, said the organization provides resources and interpretation to help Indigenous women access services in their own language. She said the group brings together women from several communities in Huehuetenango, including Santiago Chimaltenango, Todos Santos Cuchumatán and Santa Bárbara.
 
 Participants can also access individual counseling, referrals to community resources and accompaniment to appointments at hospitals and courts. The organization also provides leadership training, including workshops that prepare women to support others experiencing emotional challenges and wage theft.
+
+&nbsp;
+
+```
+size: text
+alt: YouTube 360 video of the MUA Garden
+<iframe width="560" height="315" src="https://www.youtube.com/embed/uhih2zgN2wc?si=GPArnphijYF-WEpL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+```
+
+&nbsp;
 
 Beyond providing services, the initiative has invested in developing community leadership. Eleven Mam women leaders now help facilitate activities, organize workshops and strengthen the group's outreach. Some members also serve as interpreters, allowing women who speak Mam and Spanish to help others access information.
 
