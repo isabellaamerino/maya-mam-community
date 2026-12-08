@@ -155,6 +155,7 @@ Participants can also access individual counseling, referrals to community resou
 size: text
 alt: YouTube 360 video of the MUA Garden
 <iframe width="560" height="315" src="https://www.youtube.com/embed/uhih2zgN2wc?si=GPArnphijYF-WEpL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+caption: 360 of the Mujeres Unidas Activas garden, by Wuendy Calmo
 ```
 
 &nbsp;
@@ -377,6 +378,7 @@ Rather than relying solely on outside institutions to address community challeng
 size: text
 alt: YouTube video detailing Oswaldo Martin's personal experience as a Maya Mam
 <iframe width="560" height="315" src="https://www.youtube.com/embed/eo_WQg6ip5A?si=7E3o8UalQcCcPlPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+caption: Oswaldo Martin's experience as a Maya Mam living in Oakland, by Suad Mohamed
 ```
 
 &nbsp;
