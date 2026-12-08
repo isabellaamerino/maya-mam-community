@@ -109,14 +109,6 @@ In response to these challenges, Mujeres Unidas y Activas (MUA), an Oakland-base
 The group held its first dedicated virtual meeting in January 2021, bringing together 14 women. Since then, it has grown into a network reaching more than 170 Mam women.
 
 ```
-size: text
-alt: YouTube video of the Mujeres Unidas Activas introduction of themselves and their group
-<iframe width="560" height="315" src="https://www.youtube.com/embed/HVoBzRSWr5g?si=iCbcM5Tinpd9zj_b" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-```
-
-&nbsp;
-
-```
 embed: scrolly
 position: right
 
@@ -170,7 +162,7 @@ For the women involved, the group provides an opportunity to maintain cultural c
 ```
 size: text
 alt: YouTube video of the Mujeres Unidas Activas
-<iframe width="560" height="315" src="https://www.youtube.com/embed/GzSQ2FTMBiA?si=48QHw1LaST8VsVYb" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/GzSQ2FTMBiA?si=c_jHiK2Q__HjyXrx" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
 
 &nbsp;
