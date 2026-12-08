@@ -167,6 +167,14 @@ Grupo Mam's growth reflects an effort to ensure Indigenous immigrant women are n
 
 For the women involved, the group provides an opportunity to maintain cultural connections, build relationships and develop a stronger voice in the communities where they now live.
 
+```
+size: text
+alt: YouTube video of the Mujeres Unidas Activas
+<iframe width="560" height="315" src="https://www.youtube.com/embed/GzSQ2FTMBiA?si=48QHw1LaST8VsVYb" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+```
+
+&nbsp;
+
 **Strengthening Oakland’s growing Mam community** *by Isabella Merino*
 
 For more than 20 years, Oswaldo Martin has watched Oakland’s Mam community grow from a small population into a significant presence throughout the city. From neighborhood stores and schools to street vendors, he said, the community’s growth has helped change how Indigenous Guatemalans are recognized.&nbsp;
